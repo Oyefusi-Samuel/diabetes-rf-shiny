@@ -1,0 +1,10 @@
+name: diabetes-rf-shiny
+title:
+username: samueloyefusi
+account: samueloyefusi
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17546699
+bundleId: 12172127
+url: https://samueloyefusi.shinyapps.io/diabetes-rf-shiny/
+version: 1
